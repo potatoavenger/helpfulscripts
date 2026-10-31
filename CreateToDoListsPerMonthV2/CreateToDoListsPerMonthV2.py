@@ -37,7 +37,7 @@ def generate_special_todo_tasks(day):
     if day_of_week < 5: # only on weekdays minus Friday
         tasks.append(PICK_UP)
 
-    if day_of_week == 2: # exery Tuesday
+    if day_of_week == 1 or day_of_week == 2: # every Monday & Tuesday
         tasks.append(TRASH)
 
     if day_of_week == 7:
