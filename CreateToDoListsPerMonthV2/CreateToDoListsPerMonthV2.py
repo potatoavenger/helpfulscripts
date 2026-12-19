@@ -17,6 +17,8 @@ MAIL = "- [ ] mail\n"
 BUDGET = "- [ ] budget\n" 
 TODO_LIST = "- [ ] to do list\n"
 BACKUP_OBSIDIAN = "- [ ] backup Obsidian\n"
+CLEAN_BATHROOM = "- [ ] clean bathroom\n"
+CLEAN_COUCH = "- [ ] clean couch\n"
 
 
 def determine_days_in_month(month):
@@ -37,11 +39,13 @@ def generate_special_todo_tasks(day):
     if day_of_week < 5: # only on weekdays minus Friday
         tasks.append(PICK_UP)
 
-    if day_of_week == 1 or day_of_week == 2: # every Monday & Tuesday
-        tasks.append(TRASH)
+    if day_of_week == 6: # every Saturday
+        tasks.append(CLEAN_BATHROOM)
 
-    if day_of_week == 7:
+    if day_of_week == 7: # every Sunday
+        tasks.append(CLEAN_COUCH)
         tasks.append(BACKUP_OBSIDIAN)
+
 
     if day_of_week == 1 or day_of_week == 4: # every Monday and Thursday
         tasks.append(MAIL)
